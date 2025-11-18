@@ -1,4 +1,4 @@
-# Hand Tracking Module - README
+# Hand Tracking Module
 
 ## Overview
 
